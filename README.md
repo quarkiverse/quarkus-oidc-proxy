@@ -32,6 +32,7 @@ Quarkus OIDC Proxy provides different version streams:
 |-------------------|--------------------|
 | <=3.35            | 0.6.x              |
 | >=3.36.x, < 4.x   | 0.7.x, 0.8.x       |
+| >=4.x             | >=1.0.0            |
 
 Currently, while it remains an experimental extension, it uses a minor version to differentiate between different streams.
 
