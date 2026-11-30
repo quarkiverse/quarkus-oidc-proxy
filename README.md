@@ -28,10 +28,10 @@ Quarkus OIDC Proxy is tightly coupled with the Quarkus OIDC extension and may ha
 
 Quarkus OIDC Proxy provides different version streams:
 
-| Quarkus  | Quarkus OIDC Proxy |
-|----------|--------------------|
-| <=3.35   | 0.6.x              |
-| >=3.36.x | 0.7.x              |
+| Quarkus           | Quarkus OIDC Proxy |
+|-------------------|--------------------|
+| <=3.35            | 0.6.x              |
+| >=3.36.x, < 4.x   | 0.7.x, 0.8.x       |
 
 Currently, while it remains an experimental extension, it uses a minor version to differentiate between different streams.
 
